@@ -1,3 +1,6 @@
+## Preview:
+![Digital Clock Preview](preview.png)
+
 # Digital Clock
 
 A desktop digital clock application built with PyQt6 that displays the current time and date in real-time.
